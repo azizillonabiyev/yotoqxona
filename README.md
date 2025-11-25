@@ -1,0 +1,2 @@
+# yotoqxona
+Tizimi
